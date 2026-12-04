@@ -1,6 +1,6 @@
 # The Postgres Mistakes We All Still Make
 
-Talk by Scott Mead (scott@meads.us), NYC Postgres Meetup, November 18 2026.
+Talk by Scott Mead (scott@meads.us). Slides for each event are published as [releases](https://github.com/pgcraftsman/talks/releases); first given at the NYC Postgres Meetup, November 18 2026.
 Slides, charts, the SQL behind the detection slides, and the scripts that build all of it.
 
 **View the slides:** https://pgcraftsman.github.io/talks/the-postgres-mistakes-we-all-still-make/deck/public/slides-postable.html

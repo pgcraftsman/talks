@@ -3,7 +3,7 @@ marp: true
 theme: pgslides
 paginate: true
 size: 16:9
-footer: 'Scott Mead · scott@meads.us · NYC Postgres Meetup · 2026 · Creative Commons Attribution License'
+footer: 'Scott Mead pgCraftsman.io - Creative Commons Attribution License'
 title: The Postgres Mistakes We All Still Make
 ---
 
@@ -13,8 +13,6 @@ title: The Postgres Mistakes We All Still Make
 
 Scott Mead
 Senior Staff Engineer · Lakebase · Databricks
-
-NYC Postgres Meetup · November 18, 2026
 
 ---
 
@@ -541,7 +539,7 @@ SELECT now(), datname, sessions,
 
 <!-- _class: code-xl -->
 
-# The `users` table in 2026
+# The modern-day `users` table
 
 <div class="center-img">
 
@@ -1754,7 +1752,7 @@ Thirty years of the same response, raise `max_connections`.
 
 Scott Mead · scott@meads.us
 
-Slides and the SQL from this talk will be posted: https://www.meetup.com/postgres-nyc/
+Slides and the SQL from this talk: https://pgcraftsman.io/talks/the-postgres-mistakes-we-all-still-make/
 
 <small>Slides: Creative Commons Attribution License (CC BY 4.0). SQL and scripts: PostgreSQL License.</small>
 

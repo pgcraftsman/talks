@@ -3,7 +3,7 @@ marp: true
 theme: pgslides
 paginate: true
 size: 16:9
-footer: 'Scott Mead · scott@meads.us · NYC Postgres Meetup · 2026 · Creative Commons Attribution License'
+footer: 'Scott Mead pgCraftsman.io - Creative Commons Attribution License'
 title: The Postgres Mistakes We All Still Make
 ---
 
@@ -17,8 +17,6 @@ title: The Postgres Mistakes We All Still Make
 
 Scott Mead
 Senior Staff Engineer · Lakebase · Databricks
-
-NYC Postgres Meetup · November 18, 2026
 
 ---
 
@@ -620,7 +618,7 @@ pg_stat_statements for queryid to statement; a comment tag on every ORM statemen
 [//]: # (slide 12 · mvcc-json)
 <div class="devtag">JSON</div>
 
-# The `users` table in 2026
+# The modern-day `users` table
 
 <!-- SCOTT: the developer tie-back. Sizes are pg_column_size() of the jsonb on local PG 17.10, 2026-11-17:
      v1 Jane 78 bytes, v1 Mike 79. Tuple = 24 header + 8 id + the jsonb. -->
@@ -1981,7 +1979,7 @@ Thirty years of the same response, raise `max_connections`.
 
 Scott Mead · scott@meads.us
 
-Slides and the SQL from this talk will be posted: https://www.meetup.com/postgres-nyc/
+Slides and the SQL from this talk: https://pgcraftsman.io/talks/the-postgres-mistakes-we-all-still-make/
 
 <small>Slides: Creative Commons Attribution License (CC BY 4.0). SQL and scripts: PostgreSQL License.</small>
 
